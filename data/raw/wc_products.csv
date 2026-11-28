@@ -1,0 +1,111 @@
+ID,Type,SKU,Name,Published,Regular price,Categories,Tags,Stock,Attribute 1 name,Attribute 1 value(s),Date created
+101,simple,ML-FOU-0001,"Carré de soie Jardin d'Hiver 90, Ivoire",1,205.0,Foulards > Grands carrés,Jardin d'Hiver,30,Collection,Jardin d'Hiver,2023-01-01
+102,simple,ML-FOU-0002,"Carré de soie Riviera 90, Corail",1,170.0,Foulards > Grands carrés,Riviera,27,Collection,Riviera,2023-04-01
+105,simple,ML-FOU-0003,"Carré de soie Art Déco 90, Émeraude",1,240.0,Foulards > Grands carrés,Art Déco,30,Collection,Art Déco,2023-09-01
+108,simple,ML-FOU-0004,"Carré de soie Safari Doré 90, Indigo",1,195.0,Foulards > Grands carrés,Safari Doré,18,Collection,Safari Doré,2024-03-01
+111,simple,ML-FOU-0005,"Carré de soie Bleu Nuit 90, Sable",1,240.0,Foulards > Grands carrés,Bleu Nuit,25,Collection,Bleu Nuit,2024-09-15
+113,simple,ML-FOU-0006,"Carré de soie Mosaïque 90, Bordeaux",1,215.0,Foulards > Grands carrés,Mosaïque,9,Collection,Mosaïque,2025-03-01
+116,simple,ML-FOU-0007,"Carré de soie Belle Époque 90, Ocre",1,225.0,Foulards > Grands carrés,Belle Époque,33,Collection,Belle Époque,2025-09-15
+119,simple,ML-FOU-0008,"Carré de soie Lagune 90, Rose poudré",1,255.0,Foulards > Grands carrés,Lagune,14,Collection,Lagune,2026-03-01
+122,simple,ML-FOU-0009,"Carré de soie Velours 90, Ivoire",1,180.0,Foulards > Grands carrés,Velours,31,Collection,Velours,2026-09-15
+124,simple,ML-FOU-0010,"Carré de soie Jardin d'Hiver 90, Corail",1,175.0,Foulards > Grands carrés,Jardin d'Hiver,1,Collection,Jardin d'Hiver,2023-01-01
+127,simple,ML-FOU-0011,"Carré de soie Riviera 90, Émeraude",1,255.0,Foulards > Grands carrés,Riviera,29,Collection,Riviera,2023-04-01
+130,simple,ML-FOU-0012,"Carré de soie Art Déco 90, Indigo",1,205.0,Foulards > Grands carrés,Art Déco,14,Collection,Art Déco,2023-09-01
+132,simple,ML-FOU-0013,"Carré de soie Safari Doré 90, Sable",1,210.0,Foulards > Grands carrés,Safari Doré,5,Collection,Safari Doré,2024-03-01
+134,simple,ML-FOU-0014,"Carré de soie Bleu Nuit 90, Bordeaux",1,205.0,Foulards > Grands carrés,Bleu Nuit,26,Collection,Bleu Nuit,2024-09-15
+137,simple,ML-FOU-0015,"Carré de soie Lagune 55, Ivoire",1,115.0,Foulards > Petits carrés,Lagune,35,Collection,Lagune,2026-03-01
+138,simple,ML-FOU-0016,"Carré de soie Velours 55, Corail",1,110.0,Foulards > Petits carrés,Velours,33,Collection,Velours,2026-09-15
+139,simple,ML-FOU-0017,"Carré de soie Jardin d'Hiver 55, Émeraude",1,85.0,Foulards > Petits carrés,Jardin d'Hiver,31,Collection,Jardin d'Hiver,2023-01-01
+141,simple,ML-FOU-0018,"Carré de soie Riviera 55, Indigo",1,115.0,Foulards > Petits carrés,Riviera,22,Collection,Riviera,2023-04-01
+143,simple,ML-FOU-0019,"Carré de soie Art Déco 55, Sable",1,110.0,Foulards > Petits carrés,Art Déco,9,Collection,Art Déco,2023-09-01
+144,simple,ML-FOU-0020,"Carré de soie Safari Doré 55, Bordeaux",1,110.0,Foulards > Petits carrés,Safari Doré,34,Collection,Safari Doré,2024-03-01
+146,simple,ML-FOU-0021,"Carré de soie Bleu Nuit 55, Ocre",1,115.0,Foulards > Petits carrés,Bleu Nuit,22,Collection,Bleu Nuit,2024-09-15
+148,simple,ML-FOU-0022,"Carré de soie Mosaïque 55, Rose poudré",1,105.0,Foulards > Petits carrés,Mosaïque,24,Collection,Mosaïque,2025-03-01
+149,simple,ML-FOU-0023,"Carré de soie Belle Époque 55, Ivoire",1,100.0,Foulards > Petits carrés,Belle Époque,11,Collection,Belle Époque,2025-09-15
+151,simple,ML-FOU-0024,"Carré de soie Lagune 55, Corail",1,120.0,Foulards > Petits carrés,Lagune,32,Collection,Lagune,2026-03-01
+152,simple,ML-FOU-0025,"Ruban de soie Lagune, Ivoire",1,50.0,Foulards > Rubans,Lagune,11,Collection,Lagune,2026-03-01
+153,simple,ML-FOU-0026,"Ruban de soie Velours, Corail",1,65.0,Foulards > Rubans,Velours,22,Collection,Velours,2026-09-15
+155,simple,ML-FOU-0027,"Ruban de soie Jardin d'Hiver, Émeraude",1,65.0,Foulards > Rubans,Jardin d'Hiver,16,Collection,Jardin d'Hiver,2023-01-01
+157,simple,ML-FOU-0028,"Ruban de soie Riviera, Indigo",1,45.0,Foulards > Rubans,Riviera,0,Collection,Riviera,2023-04-01
+160,simple,ML-FOU-0029,"Ruban de soie Art Déco, Sable",1,50.0,Foulards > Rubans,Art Déco,18,Collection,Art Déco,2023-09-01
+163,simple,ML-FOU-0030,"Ruban de soie Safari Doré, Bordeaux",1,60.0,Foulards > Rubans,Safari Doré,6,Collection,Safari Doré,2024-03-01
+164,simple,ML-FOU-0031,"Ruban de soie Bleu Nuit, Ocre",1,55.0,Foulards > Rubans,Bleu Nuit,15,Collection,Bleu Nuit,2024-09-15
+166,simple,ML-FOU-0032,"Ruban de soie Mosaïque, Rose poudré",1,45.0,Foulards > Rubans,Mosaïque,14,Collection,Mosaïque,2025-03-01
+168,simple,ML-FOU-0033,"Écharpe Velours, Ivoire",1,210.0,Foulards > Écharpes,Velours,18,Collection,Velours,2026-09-15
+169,simple,ML-FOU-0034,"Écharpe Jardin d'Hiver, Corail",1,215.0,Foulards > Écharpes,Jardin d'Hiver,10,Collection,Jardin d'Hiver,2023-01-01
+172,simple,ML-FOU-0035,"Écharpe Riviera, Émeraude",1,165.0,Foulards > Écharpes,Riviera,3,Collection,Riviera,2023-04-01
+173,simple,ML-FOU-0036,"Écharpe Art Déco, Indigo",1,210.0,Foulards > Écharpes,Art Déco,28,Collection,Art Déco,2023-09-01
+174,simple,ML-FOU-0037,"Écharpe Safari Doré, Sable",1,150.0,Foulards > Écharpes,Safari Doré,21,Collection,Safari Doré,2024-03-01
+175,simple,ML-FOU-0038,"Écharpe Bleu Nuit, Bordeaux",1,205.0,Foulards > Écharpes,Bleu Nuit,19,Collection,Bleu Nuit,2024-09-15
+178,simple,ML-FOU-0039,"Écharpe Mosaïque, Ocre",1,165.0,Foulards > Écharpes,Mosaïque,5,Collection,Mosaïque,2025-03-01
+180,simple,ML-FOU-0040,"Écharpe Belle Époque, Rose poudré",1,185.0,Foulards > Écharpes,Belle Époque,30,Collection,Belle Époque,2025-09-15
+182,simple,ML-MOD-0041,"Cape Lagune, Ivoire",1,355.0,Mode > Capes et ponchos,Lagune,1,Collection,Lagune,2026-03-01
+184,simple,ML-MOD-0042,"Poncho Velours, Corail",1,280.0,Mode > Capes et ponchos,Velours,5,Collection,Velours,2026-09-15
+187,simple,ML-MOD-0043,"Cape Jardin d'Hiver, Émeraude",1,435.0,Mode > Capes et ponchos,Jardin d'Hiver,6,Collection,Jardin d'Hiver,2023-01-01
+189,simple,ML-MOD-0044,"Poncho Riviera, Indigo",1,370.0,Mode > Capes et ponchos,Riviera,13,Collection,Riviera,2023-04-01
+190,simple,ML-MOD-0045,"Cape Art Déco, Sable",1,350.0,Mode > Capes et ponchos,Art Déco,38,Collection,Art Déco,2023-09-01
+191,simple,ML-MOD-0046,"Poncho Safari Doré, Bordeaux",1,350.0,Mode > Capes et ponchos,Safari Doré,3,Collection,Safari Doré,2024-03-01
+193,simple,ML-MOD-0047,"Robe Velours, Ivoire",1,405.0,Mode > Robes,Velours,32,Collection,Velours,2026-09-15
+194,simple,ML-MOD-0048,"Robe Jardin d'Hiver, Corail",1,355.0,Mode > Robes,Jardin d'Hiver,33,Collection,Jardin d'Hiver,2023-01-01
+196,simple,ML-MOD-0049,"Robe Riviera, Émeraude",1,295.0,Mode > Robes,Riviera,0,Collection,Riviera,2023-04-01
+199,simple,ML-MOD-0050,"Robe Art Déco, Indigo",1,320.0,Mode > Robes,Art Déco,12,Collection,Art Déco,2023-09-01
+200,simple,ML-MOD-0051,"Robe Safari Doré, Sable",1,425.0,Mode > Robes,Safari Doré,29,Collection,Safari Doré,2024-03-01
+203,simple,ML-ACC-0052,"Boucle d'oreille Velours (à l'unité), Ivoire",1,70.0,Accessoires > Bijoux,Velours,30,Collection,Velours,2026-09-15
+206,simple,ML-ACC-0053,"Collier Jardin d'Hiver, Corail",1,60.0,Accessoires > Bijoux,Jardin d'Hiver,9,Collection,Jardin d'Hiver,2023-01-01
+208,simple,ML-ACC-0054,"Bracelet Riviera, Émeraude",1,160.0,Accessoires > Bijoux,Riviera,14,Collection,Riviera,2023-04-01
+211,simple,ML-ACC-0055,"Bague Art Déco, Indigo",1,175.0,Accessoires > Bijoux,Art Déco,12,Collection,Art Déco,2023-09-01
+213,simple,ML-ACC-0056,"Boucle d'oreille Safari Doré (à l'unité), Sable",1,85.0,Accessoires > Bijoux,Safari Doré,20,Collection,Safari Doré,2024-03-01
+214,simple,ML-ACC-0057,"Collier Bleu Nuit, Bordeaux",1,60.0,Accessoires > Bijoux,Bleu Nuit,6,Collection,Bleu Nuit,2024-09-15
+217,simple,ML-ACC-0058,"Bracelet Mosaïque, Ocre",1,165.0,Accessoires > Bijoux,Mosaïque,39,Collection,Mosaïque,2025-03-01
+220,simple,ML-ACC-0059,"Bague Belle Époque, Rose poudré",1,165.0,Accessoires > Bijoux,Belle Époque,35,Collection,Belle Époque,2025-09-15
+222,simple,ML-ACC-0060,"Boucle d'oreille Lagune (à l'unité), Ivoire",1,150.0,Accessoires > Bijoux,Lagune,12,Collection,Lagune,2026-03-01
+224,simple,ML-ACC-0061,"Collier Velours, Corail",1,65.0,Accessoires > Bijoux,Velours,14,Collection,Velours,2026-09-15
+226,simple,ML-ACC-0062,"Bracelet Jardin d'Hiver, Émeraude",1,170.0,Accessoires > Bijoux,Jardin d'Hiver,10,Collection,Jardin d'Hiver,2023-01-01
+227,simple,ML-ACC-0063,"Bague Riviera, Indigo",1,160.0,Accessoires > Bijoux,Riviera,4,Collection,Riviera,2023-04-01
+230,simple,ML-ACC-0064,"Pochette Riviera, Ivoire",1,245.0,Accessoires > Sacs et pochettes,Riviera,11,Collection,Riviera,2023-04-01
+231,simple,ML-ACC-0065,"Sac Art Déco, Corail",1,280.0,Accessoires > Sacs et pochettes,Art Déco,19,Collection,Art Déco,2023-09-01
+233,simple,ML-ACC-0066,"Pochette Safari Doré, Émeraude",1,155.0,Accessoires > Sacs et pochettes,Safari Doré,6,Collection,Safari Doré,2024-03-01
+234,simple,ML-ACC-0067,"Sac Bleu Nuit, Indigo",1,155.0,Accessoires > Sacs et pochettes,Bleu Nuit,38,Collection,Bleu Nuit,2024-09-15
+235,simple,ML-ACC-0068,"Pochette Mosaïque, Sable",1,225.0,Accessoires > Sacs et pochettes,Mosaïque,30,Collection,Mosaïque,2025-03-01
+237,simple,ML-ACC-0069,"Sac Belle Époque, Bordeaux",1,170.0,Accessoires > Sacs et pochettes,Belle Époque,1,Collection,Belle Époque,2025-09-15
+240,simple,ML-ACC-0070,"Chouchou Jardin d'Hiver, Ivoire",1,40.0,Accessoires > Accessoires cheveux,Jardin d'Hiver,29,Collection,Jardin d'Hiver,2023-01-01
+243,simple,ML-ACC-0071,"Barrette Riviera, Corail",1,50.0,Accessoires > Accessoires cheveux,Riviera,12,Collection,Riviera,2023-04-01
+244,simple,ML-ACC-0072,"Chouchou Art Déco, Émeraude",1,45.0,Accessoires > Accessoires cheveux,Art Déco,38,Collection,Art Déco,2023-09-01
+246,simple,ML-ACC-0073,"Barrette Safari Doré, Indigo",1,55.0,Accessoires > Accessoires cheveux,Safari Doré,0,Collection,Safari Doré,2024-03-01
+249,simple,ML-ACC-0074,"Chouchou Bleu Nuit, Sable",1,40.0,Accessoires > Accessoires cheveux,Bleu Nuit,4,Collection,Bleu Nuit,2024-09-15
+250,simple,ML-ACC-0075,"Barrette Mosaïque, Bordeaux",1,55.0,Accessoires > Accessoires cheveux,Mosaïque,38,Collection,Mosaïque,2025-03-01
+253,simple,ML-PAR-0076,"Eau de parfum Lagune femme, Ivoire",1,120.0,Parfums > Parfums,Lagune,33,Collection,Lagune,2026-03-01
+254,simple,ML-PAR-0077,"Eau de parfum Velours homme, Corail",1,100.0,Parfums > Parfums,Velours,10,Collection,Velours,2026-09-15
+257,simple,ML-PAR-0078,"Eau de parfum Jardin d'Hiver femme, Émeraude",1,105.0,Parfums > Parfums,Jardin d'Hiver,30,Collection,Jardin d'Hiver,2023-01-01
+259,simple,ML-PAR-0079,"Eau de parfum Riviera homme, Indigo",1,140.0,Parfums > Parfums,Riviera,11,Collection,Riviera,2023-04-01
+261,simple,ML-MAI-0080,"Bougie parfumée Riviera, Ivoire",1,60.0,Maison > Bougies,Riviera,14,Collection,Riviera,2023-04-01
+264,simple,ML-MAI-0081,"Bougie parfumée Art Déco, Corail",1,60.0,Maison > Bougies,Art Déco,34,Collection,Art Déco,2023-09-01
+265,simple,ML-MAI-0082,"Bougie parfumée Safari Doré, Émeraude",1,65.0,Maison > Bougies,Safari Doré,9,Collection,Safari Doré,2024-03-01
+268,simple,ML-MAI-0083,"Bougie parfumée Bleu Nuit, Indigo",1,45.0,Maison > Bougies,Bleu Nuit,4,Collection,Bleu Nuit,2024-09-15
+270,simple,ML-MAI-0084,"Bougie parfumée Mosaïque, Sable",1,70.0,Maison > Bougies,Mosaïque,5,Collection,Mosaïque,2025-03-01
+273,simple,ML-MAI-0085,"Bougie parfumée Belle Époque, Bordeaux",1,75.0,Maison > Bougies,Belle Époque,5,Collection,Belle Époque,2025-09-15
+274,simple,ML-MAI-0086,"Coussin Art Déco, Ivoire",1,95.0,Maison > Coussins,Art Déco,21,Collection,Art Déco,2023-09-01
+275,simple,ML-MAI-0087,"Coussin Safari Doré, Corail",1,90.0,Maison > Coussins,Safari Doré,33,Collection,Safari Doré,2024-03-01
+276,simple,ML-MAI-0088,"Coussin Bleu Nuit, Émeraude",1,120.0,Maison > Coussins,Bleu Nuit,32,Collection,Bleu Nuit,2024-09-15
+278,simple,ML-MAI-0089,"Coussin Mosaïque, Indigo",1,100.0,Maison > Coussins,Mosaïque,29,Collection,Mosaïque,2025-03-01
+281,simple,ML-MAI-0090,"Coussin Belle Époque, Sable",1,130.0,Maison > Coussins,Belle Époque,19,Collection,Belle Époque,2025-09-15
+282,simple,ML-MAI-0091,"Coussin Lagune, Bordeaux",1,100.0,Maison > Coussins,Lagune,25,Collection,Lagune,2026-03-01
+284,simple,ML-MAI-0092,"Assiette Velours, Ivoire",1,45.0,Maison > Art de la table,Velours,16,Collection,Velours,2026-09-15
+285,simple,ML-MAI-0093,"Plateau Jardin d'Hiver, Corail",1,45.0,Maison > Art de la table,Jardin d'Hiver,33,Collection,Jardin d'Hiver,2023-01-01
+288,simple,ML-MAI-0094,"Serviettes de table Riviera, Émeraude",1,105.0,Maison > Art de la table,Riviera,3,Collection,Riviera,2023-04-01
+289,simple,ML-MAI-0095,"Assiette Art Déco, Indigo",1,105.0,Maison > Art de la table,Art Déco,39,Collection,Art Déco,2023-09-01
+291,simple,ML-MAI-0096,"Plateau Safari Doré, Sable",1,100.0,Maison > Art de la table,Safari Doré,25,Collection,Safari Doré,2024-03-01
+294,simple,ML-MAI-0097,"Serviettes de table Bleu Nuit, Bordeaux",1,80.0,Maison > Art de la table,Bleu Nuit,21,Collection,Bleu Nuit,2024-09-15
+297,simple,ML-MAI-0098,"Assiette Mosaïque, Ocre",1,70.0,Maison > Art de la table,Mosaïque,18,Collection,Mosaïque,2025-03-01
+298,simple,ML-MAI-0099,"Plateau Belle Époque, Rose poudré",1,50.0,Maison > Art de la table,Belle Époque,10,Collection,Belle Époque,2025-09-15
+299,simple,ML-MAI-0100,"Affiche Safari Doré, Ivoire",1,75.0,Maison > Affiches,Safari Doré,20,Collection,Safari Doré,2024-03-01
+301,simple,ML-MAI-0101,"Affiche Bleu Nuit, Corail",1,80.0,Maison > Affiches,Bleu Nuit,7,Collection,Bleu Nuit,2024-09-15
+304,simple,ML-MAI-0102,"Affiche Mosaïque, Émeraude",1,80.0,Maison > Affiches,Mosaïque,26,Collection,Mosaïque,2025-03-01
+307,simple,ML-MAI-0103,"Affiche Belle Époque, Indigo",1,90.0,Maison > Affiches,Belle Époque,18,Collection,Belle Époque,2025-09-15
+309,simple,ML-MAI-0104,"Affiche Lagune, Sable",1,110.0,Maison > Affiches,Lagune,8,Collection,Lagune,2026-03-01
+312,simple,ML-BAI-0105,"Paréo Bleu Nuit, Ivoire",1,120.0,Bain > Paréos et serviettes,Bleu Nuit,21,Collection,Bleu Nuit,2024-09-15
+313,simple,ML-BAI-0106,"Serviette de plage Mosaïque, Corail",1,85.0,Bain > Paréos et serviettes,Mosaïque,29,Collection,Mosaïque,2025-03-01
+315,simple,ML-BAI-0107,"Paréo Belle Époque, Émeraude",1,80.0,Bain > Paréos et serviettes,Belle Époque,34,Collection,Belle Époque,2025-09-15
+317,simple,ML-BAI-0108,"Serviette de plage Lagune, Indigo",1,130.0,Bain > Paréos et serviettes,Lagune,3,Collection,Lagune,2026-03-01
+319,simple,ML-BAI-0109,"Paréo Velours, Sable",1,80.0,Bain > Paréos et serviettes,Velours,37,Collection,Velours,2026-09-15
+320,simple,ML-BAI-0110,"Serviette de plage Jardin d'Hiver, Bordeaux",1,115.0,Bain > Paréos et serviettes,Jardin d'Hiver,32,Collection,Jardin d'Hiver,2023-01-01

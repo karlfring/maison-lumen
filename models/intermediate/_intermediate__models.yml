@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: int_orders__enriched
+    description: Commandes hors tests, avec clé client unique, numéro de commande du client et canal.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests: [not_null]
+      - name: order_channel
+        data_tests: [not_null]
+
+  - name: int_order_items__enriched
+    description: Lignes de commande enrichies du produit et de la commande.
+    columns:
+      - name: order_item_id
+        data_tests: [unique, not_null]
+      - name: category
+        data_tests: [not_null]
+
+  - name: int_customers
+    description: Une ligne par client (compte ou invité) avec historique, canal d'acquisition et gamme d'entrée.
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: acquisition_channel
+        data_tests: [not_null]
+      - name: first_category
+        data_tests: [not_null]

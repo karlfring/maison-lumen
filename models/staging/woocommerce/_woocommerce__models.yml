@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: stg_woocommerce__orders
+    description: >
+      Commandes typées et nettoyées. Une ligne par commande. Les commandes de
+      test sont signalées (is_test_order) mais pas supprimées.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: customer_email_hash
+        description: Empreinte de l'e-mail, seule clé commune aux clients avec compte et aux invités.
+        data_tests: [not_null]
+      - name: order_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [completed, processing, refunded, cancelled, failed, on-hold, pending]
+      - name: attribution_source_type
+        description: Type de source WooCommerce. Vide avant la mise en place du suivi.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [utm, organic, referral, typein, admin, mobile_app, unknown]
+      - name: total_amount
+        data_tests: [not_null]
+
+  - name: stg_woocommerce__order_items
+    description: Lignes de commande. Une ligne par produit commandé.
+    columns:
+      - name: order_item_id
+        data_tests: [unique, not_null]
+      - name: order_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_woocommerce__orders')
+                field: order_id
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_woocommerce__products')
+                field: product_id
+
+  - name: stg_woocommerce__products
+    description: Catalogue produits, avec gamme et sous-catégorie séparées.
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+      - name: sku
+        data_tests: [unique, not_null]
+      - name: category
+        data_tests: [not_null]
+
+  - name: stg_woocommerce__newsletter_subscribers
+    description: Abonnés newsletter, clients ou simples prospects.
+    columns:
+      - name: subscriber_email_hash
+        data_tests: [unique, not_null]

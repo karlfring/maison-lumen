@@ -1,0 +1,14 @@
+.venv/
+target/
+dbt_packages/
+logs/
+*.duckdb
+*.duckdb.wal
+data/external/*
+!data/external/.gitkeep
+.user.yml
+exports/
+export_log.txt
+build_log.txt
+install_log.txt
+/captures/

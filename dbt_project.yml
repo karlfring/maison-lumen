@@ -1,0 +1,30 @@
+name: maison_lumen
+version: "1.0.0"
+config-version: 2
+profile: maison_lumen
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # Passe à true une fois la base officielle des codes postaux téléchargée
+  # dans data/external/ (voir README).
+  with_open_data: false
+  # Date à partir de laquelle WooCommerce enregistre l'origine des commandes
+  attribution_start_date: "2024-02-01"
+
+models:
+  maison_lumen:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts

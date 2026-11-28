@@ -1,0 +1,98 @@
+// =====================================================================
+// Maison Lumen : mesures DAX pour Power BI
+// À créer dans une table « _Mesures » (Accueil > Entrer des données,
+// table vide nommée _Mesures), puis Nouvelle mesure pour chacune.
+// =====================================================================
+
+// ---------- Table de dates (Modélisation > Nouvelle table) ----------
+Calendrier =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2023, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+    "Année", YEAR ( [Date] ),
+    "Mois n°", MONTH ( [Date] ),
+    "Mois", FORMAT ( [Date], "mmm yyyy" ),
+    "Début de mois", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 )
+)
+// Puis : marquer comme table de dates (colonne Date),
+// et trier la colonne « Mois » par « Début de mois ».
+
+// ---------- Colonne calculée dans fct_orders ----------
+Tranche panier =
+IF (
+    fct_orders[net_merchandise_amount] < 300,
+    FLOOR ( fct_orders[net_merchandise_amount], 20 ),
+    300
+)
+
+// ---------- Ventes ----------
+CA net =
+CALCULATE (
+    SUM ( fct_orders[net_merchandise_amount] ),
+    fct_orders[is_valid_order] = TRUE ()
+)
+
+Commandes =
+CALCULATE ( COUNTROWS ( fct_orders ), fct_orders[is_valid_order] = TRUE () )
+
+Panier moyen =
+DIVIDE ( [CA net], [Commandes] )
+
+CA N-1 =
+CALCULATE ( [CA net], SAMEPERIODLASTYEAR ( Calendrier[Date] ) )
+
+Évolution vs N-1 =
+DIVIDE ( [CA net] - [CA N-1], [CA N-1] )
+
+// ---------- Clients ----------
+Clients =
+COUNTROWS ( dim_customers )
+
+Clients particuliers =
+CALCULATE ( COUNTROWS ( dim_customers ), dim_customers[is_b2b] = FALSE () )
+
+Taux de rachat =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( dim_customers ),
+        dim_customers[is_b2b] = FALSE (),
+        dim_customers[is_repeat_customer] = TRUE ()
+    ),
+    [Clients particuliers]
+)
+
+Valeur à 12 mois =
+CALCULATE (
+    AVERAGE ( dim_customers[revenue_12m] ),
+    dim_customers[is_b2b] = FALSE (),
+    dim_customers[has_12m_history] = TRUE ()
+)
+
+Part du CA des 20 % meilleurs clients =
+DIVIDE (
+    CALCULATE (
+        SUM ( dim_customers[net_revenue] ),
+        dim_customers[is_b2b] = FALSE (),
+        dim_customers[is_top_20_pct_value] = TRUE ()
+    ),
+    CALCULATE ( SUM ( dim_customers[net_revenue] ), dim_customers[is_b2b] = FALSE () )
+)
+
+CA des clients =
+SUM ( dim_customers[net_revenue] )
+
+Part du CA (segment) =
+DIVIDE ( [CA des clients], CALCULATE ( [CA des clients], ALL ( dim_customers[rfm_segment] ) ) )
+
+// ---------- Prospects ----------
+Abonnés jamais acheteurs =
+CALCULATE (
+    COUNTROWS ( newsletter_subscribers ),
+    newsletter_subscribers[is_active_subscriber] = TRUE (),
+    newsletter_subscribers[is_customer] = FALSE ()
+)
+
+Abonnés actifs sans achat (90 j) =
+CALCULATE (
+    [Abonnés jamais acheteurs],
+    newsletter_subscribers[opens_last_90d] > 0
+)

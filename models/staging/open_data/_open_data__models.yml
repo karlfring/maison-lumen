@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_open_data__codes_postaux
+    description: >
+      Correspondance code postal / commune INSEE. Un code postal peut couvrir
+      plusieurs communes : le rapprochement avec les clients se fait aussi sur
+      le nom de ville (couche intermediate).
+    columns:
+      - name: code_commune_insee
+        data_tests: [not_null]
+      - name: code_postal
+        data_tests: [not_null]

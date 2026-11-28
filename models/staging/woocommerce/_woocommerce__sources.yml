@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: woocommerce
+    description: >
+      Exports WooCommerce (fictifs pour Maison Lumen). Les CSV sont lus
+      directement par DuckDB, tout en texte : le typage se fait dans le staging.
+    config:
+      external_location: "read_csv('data/raw/{name}.csv', header = true, all_varchar = true)"
+    tables:
+      - name: wc_orders
+        description: Une ligne par commande, avec les métadonnées d'attribution WooCommerce.
+      - name: wc_order_items
+        description: Une ligne par produit commandé.
+      - name: wc_products
+        description: Export produits WooCommerce.
+      - name: newsletter_subscribers
+        description: Abonnés à la newsletter, acheteurs ou non.

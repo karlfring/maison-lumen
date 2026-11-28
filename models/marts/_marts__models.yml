@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: Clients et segment RFM. Table de référence pour « qui sont les meilleurs clients ».
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: rfm_segment
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Revendeur', 'Fidèles actifs', 'Fidèles à réactiver', 'Clients en développement',
+                         'À réactiver', 'Nouveaux clients', 'Acheteurs uniques récents', 'Acheteurs uniques anciens']
+
+  - name: fct_orders
+    description: Une ligne par commande (hors tests), valide ou non.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_key
+              config:
+                where: "is_valid_order"
+
+  - name: fct_order_lines
+    description: Une ligne par produit commandé.
+    columns:
+      - name: order_item_id
+        data_tests: [unique, not_null]
+
+  - name: dim_products
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+
+  - name: mart_acquisition_channels
+    description: Clients, taux de rachat, panier d'entrée et valeur à 12 mois par canal d'acquisition.
+    columns:
+      - name: acquisition_channel
+        data_tests: [unique, not_null]

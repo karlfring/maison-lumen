@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: open_data
+    description: >
+      Données publiques réelles, à télécharger dans data/external/ (voir README).
+    tables:
+      - name: laposte_codes_postaux
+        description: Base officielle des codes postaux (La Poste, data.gouv.fr).
+        config:
+          external_location: "read_csv('data/external/laposte_codes_postaux.csv', header = true, all_varchar = true, normalize_names = true)"

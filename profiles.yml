@@ -1,0 +1,8 @@
+# Profil local : tout tient dans un fichier DuckDB, sans serveur ni compte cloud.
+maison_lumen:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: maison_lumen.duckdb
+      threads: 4
